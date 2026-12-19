@@ -9,3 +9,4 @@ jq
 beautifulsoup4
 lxml
 ipykernel
+rapidocr
